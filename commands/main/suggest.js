@@ -5,7 +5,7 @@ module.exports = {
   name: "suggest",
   usage: "suggest <message>",
   description: "Send your Suggestion",
-  category: "main",
+  category: "info",
   run: (client, message, args) => {
     
     if(!args.length) {
@@ -23,7 +23,7 @@ module.exports = {
     let embed = new MessageEmbed()
     .setAuthor("SUGGESTION: " + message.author.tag, message.author.avatarURL())
     .setThumbnail(message.author.avatarURL())
-    .setColor("#ff2050")
+    .setColor("#66ffff")
     .setDescription(args.join(" "))
     .setTimestamp()
     
